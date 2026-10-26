@@ -1,9 +1,9 @@
 
 def encrypt(message,shift):
-    encrypted_message - ""
+    encrypted_message = ""
 
     for character in message: 
-        if character.isalptha():
+        if character.isalpha():
             if character.isupper():
                 base = ord('A')
             else:

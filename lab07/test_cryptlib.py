@@ -20,3 +20,4 @@ def test_decrypt_restores_original():
     encrypted = encrypt(message, 5)
 
     assert decrypt(encrypted, 5) == message
+
